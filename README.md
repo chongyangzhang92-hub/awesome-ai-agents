@@ -76,6 +76,7 @@ Adala: Autonomous Data (Labeling) Agent framework
 <details>
 
 ![Image](https://github.com/HumanSignal/Adala/raw/master/docs/src/img/logo-dark-mode.png)
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Apache-2.0 open-source Android app running native ARM64 Codex CLI alongside an on-device background VirtualDisplay GUI automation engine (Set-of-Mark visual grounding, 1-tap Shizuku/Wireless ADB, and BYOK multi-model switching). ![GitHub Repo stars](https://img.shields.io/github/stars/chongyangzhang92-hub/codex-go?style=social)
 
 ### Category
 General purpose, Build your own, Multi-agent
